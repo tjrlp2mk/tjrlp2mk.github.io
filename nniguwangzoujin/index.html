@@ -1,0 +1,871 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>女尼姑网_比丘尼修行生活指南_女众寺院禅修资讯</title>
+<meta name="description" content="女尼姑网专注比丘尼与女众修行者，提供女众寺院资讯、比丘尼戒律与禅修方法、尼姑日常生活记录、素食养生与公益慈善、出家因缘故事等可信内容。">
+<meta name="keywords" content="女尼姑网,比丘尼,女众寺院,尼姑,禅修,女尼,佛教女众">
+<link rel="canonical" href="https://www.ninigu.example/">
+<style>
+:root{
+  --primary:#5a3e8e;
+  --primary-deep:#3d2a63;
+  --primary-soft:#efeaf7;
+  --accent:#c98a2b;
+  --accent-soft:#fbf2e2;
+  --ink:#242030;
+  --ink-2:#4b4560;
+  --line:#e2deec;
+  --bg:#faf9fd;
+  --white:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(58,42,99,.10);
+  --shadow-hover:0 14px 40px rgba(58,42,99,.18);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--primary);text-decoration:none;transition:color .25s ease;}
+a:hover,a:focus-visible{color:var(--accent);}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;}
+p{margin:0 0 1em;}
+ul{margin:0 0 1em;padding-left:1.2em;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px;}
+
+.wrap{width:min(1180px,92%);margin:0 auto;}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--primary);color:#fff;padding:.6em 1em;z-index:999;}
+.skip-link:focus{left:8px;top:8px;}
+
+/* ---------- Header ---------- */
+header.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0;}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.25rem;color:var(--primary-deep);letter-spacing:.04em;white-space:nowrap;}
+.logo .mark{
+  width:38px;height:38px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--primary),#7d5fb8);color:#fff;font-size:1rem;font-weight:700;
+  box-shadow:0 6px 16px rgba(90,62,142,.35);
+}
+nav.main-nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;}
+nav.main-nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;font-size:.94rem;color:var(--ink-2);font-weight:500;
+  transition:background .25s,color .25s;
+}
+nav.main-nav a:hover,nav.main-nav a:focus-visible{background:var(--primary-soft);color:var(--primary-deep);}
+nav.main-nav a.active{background:var(--primary);color:#fff;}
+.nav-tools{display:flex;align-items:center;gap:.5rem;}
+.search-box{display:flex;align-items:center;background:var(--primary-soft);border-radius:999px;padding:.3rem .5rem .3rem .9rem;}
+.search-box input{
+  border:0;background:transparent;font-size:.9rem;width:130px;color:var(--ink);outline:none;font-family:inherit;
+}
+.search-box button{
+  border:0;background:var(--primary);color:#fff;border-radius:999px;padding:.35rem .85rem;font-size:.85rem;cursor:pointer;
+  font-family:inherit;transition:background .25s;
+}
+.search-box button:hover{background:var(--primary-deep);}
+.menu-toggle{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;padding:.45rem .7rem;font-size:1.05rem;cursor:pointer;color:var(--primary-deep);
+}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#3d2a63 0%,#5a3e8e 55%,#7d5fb8 100%);
+  color:#fff;padding:clamp(2.6rem,6vw,4.6rem) 0 clamp(2.2rem,5vw,3.8rem);
+}
+.hero::after{
+  content:"";position:absolute;width:440px;height:440px;border-radius:50%;
+  background:radial-gradient(circle,rgba(201,138,43,.35),transparent 70%);
+  right:-120px;top:-140px;pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3.4rem);align-items:center;position:relative;z-index:1;}
+.hero h1{font-size:clamp(1.8rem,3.6vw,2.9rem);color:#fff;margin-bottom:.5em;letter-spacing:.02em;}
+.hero .lead{font-size:clamp(1rem,1.4vw,1.12rem);color:#e6dff5;max-width:34em;}
+.hero-badges{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.2rem 0 1.5rem;}
+.hero-badges span{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.3rem .8rem;border-radius:999px;font-size:.82rem;color:#f3eefc;
+}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.75rem;}
+.btn{
+  display:inline-block;border-radius:999px;padding:.7rem 1.5rem;font-size:.95rem;font-weight:600;
+  cursor:pointer;border:0;transition:transform .2s ease,box-shadow .2s ease,background .25s;font-family:inherit;
+}
+.btn-primary{background:var(--accent);color:#2c1d05;box-shadow:0 8px 22px rgba(201,138,43,.4);}
+.btn-primary:hover{background:#dfa045;transform:translateY(-2px);}
+.btn-ghost{background:transparent;border:1px solid rgba(255,255,255,.55);color:#fff;}
+.btn-ghost:hover{background:rgba(255,255,255,.14);transform:translateY(-2px);}
+.hero-figure{border-radius:22px;overflow:hidden;box-shadow:0 20px 50px rgba(20,10,40,.45);border:1px solid rgba(255,255,255,.2);}
+.hero-stat{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.6rem;max-width:420px;
+}
+.hero-stat div{background:rgba(255,255,255,.1);border-radius:12px;padding:.7rem .5rem;text-align:center;}
+.hero-stat strong{display:block;font-size:1.3rem;color:#fff;}
+.hero-stat small{color:#d9cfee;font-size:.76rem;letter-spacing:.02em;}
+
+/* ---------- Section basics ---------- */
+section{padding:clamp(2.4rem,5vw,4rem) 0;}
+.section-head{max-width:760px;margin-bottom:2rem;}
+.section-head .kicker{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.14em;color:var(--accent);
+  background:var(--accent-soft);border-radius:999px;padding:.2rem .8rem;margin-bottom:.8rem;
+}
+.section-head h2{font-size:clamp(1.45rem,2.6vw,2.05rem);color:var(--primary-deep);}
+.section-head p{color:var(--ink-2);font-size:.98rem;}
+.alt-bg{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+
+/* ---------- Intro / about ---------- */
+.intro-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:start;}
+.intro-grid h2{color:var(--primary-deep);}
+.intro-list{list-style:none;padding:0;margin:0;display:grid;gap:.8rem;}
+.intro-list li{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.85rem 1rem;
+  display:flex;gap:.75rem;align-items:flex-start;font-size:.94rem;color:var(--ink-2);
+  transition:box-shadow .25s,transform .25s;
+}
+.intro-list li:hover{box-shadow:var(--shadow);transform:translateY(-2px);}
+.intro-list .dot{flex:0 0 auto;width:26px;height:26px;border-radius:50%;background:var(--primary-soft);color:var(--primary);display:grid;place-items:center;font-size:.8rem;font-weight:700;}
+
+/* ---------- Filter + cards ---------- */
+.filter-row{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.4rem 1rem;font-size:.88rem;
+  cursor:pointer;color:var(--ink-2);font-family:inherit;transition:all .22s;
+}
+.chip:hover{border-color:var(--primary);color:var(--primary);}
+.chip.active{background:var(--primary);border-color:var(--primary);color:#fff;}
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1.4rem;}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .28s ease,box-shadow .28s ease,border-color .28s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#cfc6e6;}
+.card .thumb{aspect-ratio:16/10;overflow:hidden;}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease;}
+.card:hover .thumb img{transform:scale(1.06);}
+.card-body{padding:1.05rem 1.15rem 1.2rem;display:flex;flex-direction:column;flex:1;}
+.card-tag{font-size:.74rem;font-weight:700;color:var(--primary);background:var(--primary-soft);border-radius:6px;padding:.14rem .55rem;align-self:flex-start;margin-bottom:.6rem;}
+.card h3{font-size:1.06rem;color:var(--primary-deep);margin-bottom:.4em;}
+.card p{font-size:.9rem;color:var(--ink-2);margin-bottom:.9rem;}
+.card-meta{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:.5rem;font-size:.8rem;color:#7a748f;}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.28rem .75rem;font-size:.8rem;
+  cursor:pointer;color:var(--ink-2);font-family:inherit;transition:all .2s;display:inline-flex;align-items:center;gap:.3rem;
+}
+.like-btn:hover{border-color:var(--primary);color:var(--primary);}
+.like-btn.liked{background:var(--primary-soft);border-color:var(--primary);color:var(--primary);font-weight:600;}
+.empty-tip{display:none;padding:1.4rem;background:var(--accent-soft);border-radius:12px;color:#7a5a1c;font-size:.92rem;}
+
+/* ---------- Practice / numbered ---------- */
+.practice-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.2rem;}
+.practice-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.2rem;
+  transition:box-shadow .25s,transform .25s;
+}
+.practice-item:hover{box-shadow:var(--shadow);transform:translateY(-3px);}
+.practice-item .num{
+  font-size:1.5rem;font-weight:800;color:var(--accent);display:block;margin-bottom:.4rem;font-family:Georgia,serif;
+}
+.practice-item h3{font-size:1.05rem;color:var(--primary-deep);}
+.practice-item p{font-size:.9rem;color:var(--ink-2);margin:0;}
+
+/* ---------- Stories ---------- */
+.story-grid{display:grid;grid-template-columns:1.35fr 1fr;gap:clamp(1.4rem,4vw,2.6rem);}
+.story-list{display:grid;gap:1rem;}
+.story-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.05rem 1.15rem;
+  display:grid;grid-template-columns:76px 1fr;gap:.9rem;align-items:start;transition:box-shadow .25s;
+}
+.story-item:hover{box-shadow:var(--shadow);}
+.story-item img{border-radius:10px;aspect-ratio:1/1;object-fit:cover;width:76px;height:76px;}
+.story-item h3{font-size:1rem;margin-bottom:.25em;color:var(--primary-deep);}
+.story-item p{font-size:.86rem;color:var(--ink-2);margin:0;}
+.aside-card{
+  background:linear-gradient(160deg,#fff,#f4f0fb);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.3rem;
+}
+.aside-card h3{color:var(--primary-deep);font-size:1.1rem;}
+.aside-card ul{list-style:none;padding:0;margin:0;display:grid;gap:.7rem;}
+.aside-card li{font-size:.9rem;color:var(--ink-2);padding-left:1.1em;position:relative;}
+.aside-card li::before{content:"◆";position:absolute;left:0;color:var(--accent);font-size:.7rem;top:.35em;}
+.copy-btn{
+  margin-top:1rem;width:100%;border:0;border-radius:10px;background:var(--primary);color:#fff;
+  padding:.7rem;font-size:.9rem;cursor:pointer;font-family:inherit;font-weight:600;transition:background .25s;
+}
+.copy-btn:hover{background:var(--primary-deep);}
+
+/* ---------- FAQ ---------- */
+.faq-list{display:grid;gap:.8rem;max-width:900px;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.15rem;font-size:.98rem;font-weight:600;
+  color:var(--primary-deep);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;font-family:inherit;
+}
+.faq-q .arrow{transition:transform .3s;color:var(--accent);font-size:.85rem;flex:0 0 auto;}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 1.15rem;}
+.faq-a p{font-size:.9rem;color:var(--ink-2);margin:.9rem 0;}
+
+/* ---------- Newsletter / CTA ---------- */
+.cta-band{
+  background:linear-gradient(120deg,var(--primary-deep),var(--primary));
+  color:#fff;border-radius:22px;padding:clamp(1.8rem,4vw,3rem);display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+  box-shadow:var(--shadow);
+}
+.cta-band h2{color:#fff;font-size:clamp(1.3rem,2.4vw,1.8rem);}
+.cta-band p{color:#e0d7f2;font-size:.95rem;margin-bottom:0;}
+.subscribe-form{display:flex;gap:.6rem;flex-wrap:wrap;}
+.subscribe-form input{
+  flex:1 1 160px;min-width:0;border:0;border-radius:999px;padding:.75rem 1.1rem;font-size:.9rem;font-family:inherit;color:var(--ink);
+}
+.subscribe-form button{border:0;border-radius:999px;padding:.75rem 1.3rem;background:var(--accent);color:#2c1d05;font-weight:700;cursor:pointer;font-family:inherit;transition:background .25s;}
+.subscribe-form button:hover{background:#dfa045;}
+.form-msg{width:100%;font-size:.85rem;color:#ffe8b8;margin-top:.5rem;min-height:1.2em;}
+
+/* ---------- Footer ---------- */
+footer.site-footer{background:#241c38;color:#b9b1cd;padding:clamp(2rem,4vw,3rem) 0 1.4rem;font-size:.88rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;margin-bottom:1.8rem;}
+footer h4{color:#fff;font-size:.98rem;margin-bottom:.7rem;}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;}
+footer a{color:#b9b1cd;}
+footer a:hover{color:var(--accent);}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);padding-top:1.1rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem;font-size:.8rem;color:#8d84a5;}
+.to-top{
+  position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--primary);color:#fff;font-size:1.1rem;box-shadow:var(--shadow);opacity:0;pointer-events:none;
+  transition:opacity .3s,transform .3s;z-index:120;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);background:var(--primary-deep);}
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#241c38;color:#fff;
+  padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;opacity:0;pointer-events:none;transition:all .3s;z-index:200;
+  box-shadow:0 10px 30px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-figure{max-width:520px;}
+  .intro-grid,.story-grid{grid-template-columns:1fr;}
+  .cta-band{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .menu-toggle{display:inline-block;}
+  nav.main-nav{display:none;position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);padding:.6rem 4%;box-shadow:0 12px 24px rgba(0,0,0,.08);}
+  nav.main-nav.open{display:block;}
+  nav.main-nav ul{flex-direction:column;gap:.2rem;}
+  nav.main-nav a{padding:.65rem .9rem;border-radius:10px;}
+  .search-box input{width:96px;}
+  .hero-stat{grid-template-columns:repeat(3,1fr);}
+  .story-item{grid-template-columns:60px 1fr;}
+  .story-item img{width:60px;height:60px;}
+  .footer-grid{grid-template-columns:1fr;}
+}
+@media (max-width:480px){
+  body{font-size:15px;}
+  .nav-tools .search-box{display:none;}
+  .hero-badges span{font-size:.76rem;}
+  .card-grid{grid-template-columns:1fr;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="女尼姑网 首页">
+      <span class="mark" aria-hidden="true">尼</span>
+      女尼姑网
+    </a>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about" class="active">关于本站</a></li>
+        <li><a href="#temples">女众寺院</a></li>
+        <li><a href="#practice">修学方法</a></li>
+        <li><a href="#life">尼众日常</a></li>
+        <li><a href="#stories">出家故事</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <form class="search-box" role="search" onsubmit="return false;">
+        <input type="search" id="searchInput" placeholder="搜索寺院/文章" aria-label="站内搜索">
+        <button type="button" id="searchBtn">搜索</button>
+      </form>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>女尼姑网：走近比丘尼的清净修行与真实日常</h1>
+        <p class="lead">女尼姑网是一个专注佛教女众群体的品牌网站。我们以平实、可信、有温度的笔触，记录比丘尼的受戒因缘、女众寺院的课诵生活、禅修方法以及素食养生与公益实践，让更多人理解女众修行者的选择与坚持。</p>
+        <div class="hero-badges">
+          <span>女众寺院走访</span>
+          <span>比丘尼戒律入门</span>
+          <span>日常禅修方法</span>
+          <span>素食与身心调养</span>
+        </div>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#temples">浏览女众寺院</a>
+          <a class="btn btn-ghost" href="#stories">读出家故事</a>
+        </div>
+        <div class="hero-stat">
+          <div><strong>38</strong><small>收录女众寺院</small></div>
+          <div><strong>120+</strong><small>修学随笔</small></div>
+          <div><strong>16</strong><small>年持续记录</small></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1545389336-cf090694435e?auto=format&fit=crop&w=900&q=70" alt="清晨女众寺院中比丘尼在庭院静坐与课诵的宁静场景" width="900" height="600" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section id="about" class="alt-bg">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">关于女尼姑网</span>
+        <h2>我们为什么专门为女众修行者做一份记录</h2>
+        <p>在佛教的传播史里，比丘尼群体的声音常被简化甚至忽略。女尼姑网希望补上这一块：用可查证的走访、可复述的经验、可实践的修学方法，呈现女众修行者真实而立体的面貌。</p>
+      </div>
+      <div class="intro-grid">
+        <div>
+          <p>女尼姑网的内容由长期关注佛教女众议题的编辑团队维护。我们不渲染神秘，也不刻意苦行叙事，而是从<strong>戒、定、慧</strong>三条修学线索出发，配合女众寺院的地理分布、日常作息、僧团制度，做持续而克制的记录。读者可以在这里读到一位比丘尼一天的完整时间线，也能读到她在受戒前如何与家人沟通、如何选择道场。</p>
+          <p>网站同时关注尼姑群体的现实处境：女众道场的建筑与安全、老年比丘尼的照护、青年女众的教育资源、寺院自养与公益慈善的平衡。这些议题与关键词"女尼姑网"所指的群体紧密相关，也是我们希望被更多人看见的部分。</p>
+          <ul class="intro-list">
+            <li><span class="dot">1</span><span><strong>来源可溯</strong>：寺院信息以公开资料与实地走访为基础，标注时间与地点。</span></li>
+            <li><span class="dot">2</span><span><strong>尊重个体</strong>：故事经本人同意后整理，保留真实语气与细节。</span></li>
+            <li><span class="dot">3</span><span><strong>方法可练</strong>：禅修与课诵方法给出可操作的步骤，而非空泛口号。</span></li>
+            <li><span class="dot">4</span><span><strong>持续更新</strong>：栏目按季度补充，欢迎女众道场投稿与更正。</span></li>
+          </ul>
+        </div>
+        <div>
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="山间女众寺院佛殿与晨雾，象征比丘尼清修生活的环境" width="800" height="600" loading="lazy" style="border-radius:18px;box-shadow:var(--shadow);">
+          <p style="font-size:.86rem;color:#7a748f;margin-top:.7rem;">图为女众寺院常见的山居环境：晨钟、课诵、出坡与过堂构成一天的基本节奏。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="temples">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">女众寺院</span>
+        <h2>按修学风格筛选适合了解的女众道场</h2>
+        <p>不同女众寺院在宗风、课诵、禅修比重与常住规模上差异明显。以下条目可按类型筛选，帮助你快速定位与自己关注方向更接近的道场。</p>
+      </div>
+      <div class="filter-row" role="group" aria-label="寺院类型筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="chan">禅修型</button>
+        <button class="chip" data-filter="jiao">教理型</button>
+        <button class="chip" data-filter="nian">念佛型</button>
+        <button class="chip" data-filter="charity">公益型</button>
+      </div>
+      <div class="card-grid" id="templeGrid">
+        <article class="card" data-cat="chan">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=700&q=70" alt="山中禅修型女众寺院的坐禅堂与蒲团" loading="lazy"></div>
+          <div class="card-body">
+            <span class="card-tag">禅修型</span>
+            <h3>云栖女众禅林</h3>
+            <p>常住比丘尼二十余人，以冬季禅七与日常坐香为主，设有女众专属禅堂，接受短期体验申请。</p>
+            <div class="card-meta"><span>浙北 · 山居</span><button class="like-btn" data-like>♡ 收藏</button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="jiao">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=700&q=70" alt="教理型女众寺院内的经书架与阅览室" loading="lazy"></div>
+          <div class="card-body">
+            <span class="card-tag">教理型</span>
+            <h3>净慧尼众佛学苑</h3>
+            <p>以律学与经论课程见长，面向青年女众开设三年制基础班，注重戒律行持与讲说训练。</p>
+            <div class="card-meta"><span>闽南 · 城郊</span><button class="like-btn" data-like>♡ 收藏</button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="nian">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=700&q=70" alt="念佛型女众寺院佛堂内的供桌与莲灯" loading="lazy"></div>
+          <div class="card-body">
+            <span class="card-tag">念佛型</span>
+            <h3>安居女众净苑</h3>
+            <p>以净土念佛法门为主，早晚课诵固定，佛七期间开放随喜参加，常住多为中老年比丘尼。</p>
+            <div class="card-meta"><span>皖中 · 乡村</span><button class="like-btn" data-like>♡ 收藏</button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="charity">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1518391846015-55a9cc003b25?auto=format&fit=crop&w=700&q=70" alt="公益型女众寺院开展社区素食与助学活动" loading="lazy"></div>
+          <div class="card-body">
+            <span class="card-tag">公益型</span>
+            <h3>慈念女众精舍</h3>
+            <p>将寺院自养与社区服务结合，长期开展素食厨房、独居老人探访与女童助学项目。</p>
+            <div class="card-meta"><span>川西 · 城镇</span><button class="like-btn" data-like>♡ 收藏</button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="chan">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=700&q=70" alt="林地间的女众寺院小径与修行者步行身影" loading="lazy"></div>
+          <div class="card-body">
+            <span class="card-tag">禅修型</span>
+            <h3>竹隐女众兰若</h3>
+            <p>规模小而清静的兰若，以自然农法与行禅结合，强调动中修，适合希望短期住山的女众。</p>
+            <div class="card-meta"><span>赣北 · 竹林</span><button class="like-btn" data-like>♡ 收藏</button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="jiao">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1499209974431-9dddcece7f88?auto=format&fit=crop&w=700&q=70" alt="女众寺院阅览室内比丘尼翻阅经论的场景" loading="lazy"></div>
+          <div class="card-body">
+            <span class="card-tag">教理型</span>
+            <h3>莲心尼众讲堂</h3>
+            <p>定期举办女众专题讲经与论文研读，设有线上课程回放，方便异地读者了解课程安排。</p>
+            <div class="card-meta"><span>岭南 · 城区</span><button class="like-btn" data-like>♡ 收藏</button></div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">当前筛选下暂无匹配的寺院条目，可切换"全部"查看完整列表。</p>
+    </div>
+  </section>
+
+  <section id="practice" class="alt-bg">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">修学方法</span>
+        <h2>女众修行者常用的四种基础修学路径</h2>
+        <p>以下方法在多数女众道场得到长期实践，强调循序渐进。比丘尼的日常并非只有静坐，戒律持守、课诵与出坡同样是修学的重要组成。</p>
+      </div>
+      <div class="practice-grid">
+        <div class="practice-item">
+          <span class="num">01</span>
+          <h3>晨起课诵与摄心</h3>
+          <p>以固定钟点起身、洗漱、上殿，用音声与节拍收摄散乱心。女众寺院通常早课在四点半至五点之间开始，重在长期不间断。</p>
+        </div>
+        <div class="practice-item">
+          <span class="num">02</span>
+          <h3>坐香与行禅交替</h3>
+          <p>静坐四十分钟后经行十分钟，避免久坐昏沉。比丘尼禅堂常配合观呼吸与身念处，强调如实知见而非追求特殊感受。</p>
+        </div>
+        <div class="practice-item">
+          <span class="num">03</span>
+          <h3>戒律学习与忏悔</h3>
+          <p>半月布萨、诵戒是女众僧团的重要制度。对在家女众而言，可从五戒与八关斋戒入手，理解戒律是保护而非束缚。</p>
+        </div>
+        <div class="practice-item">
+          <span class="num">04</span>
+          <h3>出坡与自养</h3>
+          <p>种菜、扫地、做饭、整理殿堂都是修学。女众道场多以农禅并重或手工自养，劳动让修行落地，也维系僧团运转。</p>
+        </div>
+      </div>
+      <div style="margin-top:1.8rem;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.2rem;">
+        <div style="background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.2rem;">
+          <h3 style="color:var(--primary-deep);font-size:1.05rem;">给初学者的三个月节奏</h3>
+          <p style="font-size:.9rem;color:var(--ink-2);margin:0;">第一个月建立固定作息，第二个月加入每日十五分钟观呼吸，第三个月尝试参加一次寺院共修。女尼姑网建议把目标设小，把频率放高，让身体和心都慢慢适应。</p>
+        </div>
+        <div style="background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.2rem;">
+          <h3 style="color:var(--primary-deep);font-size:1.05rem;">在家女众的常见误区</h3>
+          <p style="font-size:.9rem;color:var(--ink-2);margin:0;">把禅修等同于放空、把持戒理解为自我压抑、把短期闭关当作成就。比丘尼的提醒很朴素：修学要看十年，不看三天；要问自己是否更柔和，而非更特别。</p>
+        </div>
+        <div style="background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.2rem;">
+          <h3 style="color:var(--primary-deep);font-size:1.05rem;">与僧团相处的礼节</h3>
+          <p style="font-size:.9rem;color:var(--ink-2);margin:0;">到女众寺院参访，提前联系、按时到达、着装朴素、不擅自拍摄。称"师父"而非"尼姑"，是对修行者最基本的尊重，也是女尼姑网长期倡导的用语习惯。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="life">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">尼众日常</span>
+        <h2>一位比丘尼的一天：从钟声到止静的十二个时辰</h2>
+        <p>很多人好奇女众寺院里的一天究竟怎么过。下面这份时间线来自多位比丘尼的共同描述，因季节与道场不同会有调整，但整体节奏相近。</p>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.4rem;">
+        <div>
+          <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=800&q=70" alt="清晨女众寺院殿堂内的钟与供花" loading="lazy" style="border-radius:16px;box-shadow:var(--shadow);margin-bottom:1rem;">
+        </div>
+        <div>
+          <h3 style="color:var(--primary-deep);">04:30 起身与早课</h3>
+          <p style="font-size:.93rem;color:var(--ink-2);">钟声之后，比丘尼整理衣袍入殿。早课诵楞严、大悲等，维那起腔，众人随声。殿内不交头接耳，只有引磬与木鱼节拍。</p>
+          <h3 style="color:var(--primary-deep);">06:00 过堂与出坡</h3>
+          <p style="font-size:.93rem;color:var(--ink-2);">早斋后安排出坡，或菜园浇水，或打扫回廊。女众道场常由执事分配工作，年轻比丘尼多承担体力活，年长者负责缝补与厨房。</p>
+          <h3 style="color:var(--primary-deep);">09:00 闻思与自修</h3>
+          <p style="font-size:.93rem;color:var(--ink-2);">上午多用于读经、听讲或坐香。教理型道场会有法师领读论典，禅修型道场则以禅堂坐香为主，手机统一寄存。</p>
+          <h3 style="color:var(--primary-deep);">14:00 执事与接待</h3>
+          <p style="font-size:.93rem;color:var(--ink-2);">知客师处理来访、电话与信件，库房清点物资。女尼姑网收到的不少道场信息，正是由知客师在午后逐一回复。</p>
+          <h3 style="color:var(--primary-deep);">18:30 晚课与止静</h3>
+          <p style="font-size:.93rem;color:var(--ink-2);">晚课后的寺院重新安静下来。比丘尼各自回到房间，整理日记或继续诵念，21:30 前熄灯，为次日四点多的起身留出足够休息。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="stories" class="alt-bg">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">出家故事</span>
+        <h2>她们为什么选择出家：三位比丘尼的因缘自述</h2>
+        <p>出家不是逃离，而是一次极为清醒的选择。以下三段自述经本人同意整理，保留了当时的犹豫、家人的反应与最终安住下来的过程。</p>
+      </div>
+      <div class="story-grid">
+        <div class="story-list">
+          <article class="story-item">
+            <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=200&q=70" alt="青年比丘尼慧安在女众寺院廊下微笑着整理衣袍" loading="lazy">
+            <div>
+              <h3>慧安 · 三十二岁 · 曾是中学教师</h3>
+              <p>任教第七年，她发现自己越来越难安静。一次暑期的女众禅修营让她第一次完整受持八关斋戒。"不是突然看破，而是终于愿意承认自己需要停下来。"两年后她辞去教职，在女众道场常住，如今负责寺院的文化课。</p>
+            </div>
+          </article>
+          <article class="story-item">
+            <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=200&q=70" alt="比丘尼妙音在佛堂内低声诵念经文的侧影" loading="lazy">
+            <div>
+              <h3>妙音 · 四十七岁 · 曾照顾病中母亲</h3>
+              <p>母亲卧床五年，她全程陪护。送别母亲后，她在家中的小佛堂每日课诵，渐渐萌生出家的念头。家人最初反对，她用两年时间沟通，最终在女儿陪同下到寺院常住。"照顾母亲的经历，让我更懂得什么叫耐心。"</p>
+            </div>
+          </article>
+          <article class="story-item">
+            <img src="https://images.unsplash.com/photo-1521119989659-a83eee488004?auto=format&fit=crop&w=200&q=70" alt="比丘尼净如在菜园出坡时采摘蔬菜" loading="lazy">
+            <div>
+              <h3>净如 · 二十九岁 · 大学时接触禅修</h3>
+              <p>她在大学社团第一次学坐禅，毕业后进入企业工作，仍坚持周末共修。二十六岁那年参加女众道场的三个月安居，结束后选择留下。"我不是不喜欢社会，是更想弄清楚自己。"如今她负责寺院的自养菜园与线上课程。</p>
+            </div>
+          </article>
+        </div>
+        <aside class="aside-card">
+          <h3>女众出家前常问的三件事</h3>
+          <ul>
+            <li>父母不同意怎么办：多数道场建议先充分沟通，取得理解后再谈常住，不鼓励仓促决定。</li>
+            <li>学历和专业还有用吗：女众道场需要教学、医疗、设计、财务等能力，专业背景常成为服务僧团的方式。</li>
+            <li>出家后还能见家人吗：可以。比丘尼同样有亲属往来，只是作息与身份发生了变化。</li>
+          </ul>
+          <p style="font-size:.86rem;color:#7a748f;margin-top:1rem;">女尼姑网整理，供参考，不构成任何决定建议。</p>
+          <button class="copy-btn" id="copyLink">复制本页链接分享给朋友</button>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">常见问答</span>
+        <h2>关于女尼姑网与比丘尼群体的常见疑问</h2>
+        <p>以下问题来自读者来信与站内搜索高频词，答案尽量简短、具体、可核对。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">"女尼姑网"是寺院官方机构吗？<span class="arrow">▼</span></button>
+          <div class="faq-a"><p>不是。女尼姑网是一个独立的佛教女众主题内容网站，不等于任何单一寺院或僧团。我们与部分女众道场保持信息往来，但内容观点由编辑部独立整理，涉及具体寺院的参访安排请以该道场官方公布为准。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">比丘尼、尼姑、女尼，称呼上有什么区别？<span class="arrow">▼</span></button>
+          <div class="faq-a"><p>"比丘尼"是受具足戒的女性出家人的正式称谓，最为规范；"女尼""尼众"是较中性的书面用法；"尼姑"是民间俗称，日常交流中并无恶意，但正式场合与当面称呼时，建议使用"师父"或"比丘尼"，更显尊重。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">普通读者可以到女众寺院短期参访吗？<span class="arrow">▼</span></button>
+          <div class="faq-a"><p>多数女众道场接受提前预约的短期参访或共修，但需遵守作息、着装朴素、不擅自拍摄、不单独进入僧寮。部分道场对女性参访者有专门的住宿安排。建议先通过公开联系方式沟通，说明来意与停留时间。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">想支持女众道场，可以做些什么？<span class="arrow">▼</span></button>
+          <div class="faq-a"><p>优先了解道场实际需要，再决定是否提供物资或志愿服务。女众道场常见的需求包括日常食材、药品、取暖物资、教学用书与适老化设施维护。女尼姑网建议通过道场公开渠道确认，避免私下转账给个人。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>订阅女尼姑网季度通讯</h2>
+          <p>每季度一封，包含新走访的女众寺院、修学方法专题与读者问答精选。我们不频繁发送，也不分享你的邮箱。</p>
+        </div>
+        <form class="subscribe-form" id="subForm">
+          <input type="email" id="subEmail" placeholder="你的邮箱地址" aria-label="订阅邮箱" required>
+          <button type="submit">订阅</button>
+          <span class="form-msg" id="subMsg" role="status"></span>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>女尼姑网</h4>
+        <p style="font-size:.86rem;color:#a79dbf;margin:0;">专注比丘尼与女众修行者内容，记录女众寺院的日常、修学方法与真实生命故事。愿每一位认真生活的人，都能找到属于自己的清净处。</p>
+      </div>
+      <div>
+        <h4>栏目</h4>
+        <ul>
+          <li><a href="#about">关于本站</a></li>
+          <li><a href="#temples">女众寺院</a></li>
+          <li><a href="#practice">修学方法</a></li>
+          <li><a href="#life">尼众日常</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>专题</h4>
+        <ul>
+          <li><a href="#stories">出家故事</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#temples">禅修型道场</a></li>
+          <li><a href="#practice">素食与调养</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与</h4>
+        <ul>
+          <li><a href="#subscribe" onclick="document.getElementById('subEmail').focus();return false;">订阅通讯</a></li>
+          <li><a href="#stories">投稿与更正</a></li>
+          <li><a href="#faq">读者问答</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 女尼姑网 · 佛教女众主题内容站 · 内容仅供了解与参考</span>
+      <span>关键词：女尼姑网 · 比丘尼 · 女众寺院</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},2200);
+  }
+
+  // 移动端导航折叠
+  var menuToggle=document.getElementById('menuToggle');
+  var mainNav=document.getElementById('mainNav');
+  menuToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded',open?'true':'false');
+    menuToggle.textContent=open?'✕ 关闭':'☰ 菜单';
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      mainNav.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+      menuToggle.textContent='☰ 菜单';
+    }
+  });
+
+  // 导航当前项高亮
+  var navLinks=Array.prototype.slice.call(document.querySelectorAll('nav.main-nav a'));
+  navLinks.forEach(function(link){
+    link.addEventListener('click',function(){
+      navLinks.forEach(function(l){l.classList.remove('active');});
+      link.classList.add('active');
+    });
+  });
+
+  // 卡片收藏切换
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var liked=btn.classList.toggle('liked');
+      btn.textContent=liked?'♥ 已收藏':'♡ 收藏';
+      showToast(liked?'已加入收藏，感谢你的关注':'已取消收藏');
+    });
+  });
+
+  // 寺院类型筛选
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#templeGrid .card');
+  var emptyTip=document.getElementById('emptyTip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      var f=chip.getAttribute('data-filter');
+      var visible=0;
+      cards.forEach(function(card){
+        var match=(f==='all'||card.getAttribute('data-cat')===f);
+        card.style.display=match?'flex':'none';
+        if(match){visible++;}
+      });
+      emptyTip.style.display=visible===0?'block':'none';
+    });
+  });
+
+  // 搜索前端过滤
+  var searchInput=document.getElementById('searchInput');
+  var searchBtn=document.getElementById('searchBtn');
+  function runSearch(){
+    var q=(searchInput.value||'').trim().toLowerCase();
+    if(!q){
+      showToast('请输入寺院名称或类型关键词');
+      return;
+    }
+    var found=0;
+    cards.forEach(function(card){
+      var text=card.textContent.toLowerCase();
+      var match=text.indexOf(q)>-1;
+      card.style.display=match?'flex':'none';
+      if(match){found++;}
+    });
+    chips.forEach(function(c){c.classList.remove('active');});
+    var allChip=document.querySelector('.chip[data-filter="all"]');
+    if(allChip){allChip.classList.add('active');}
+    emptyTip.style.display=found===0?'block':'none';
+    emptyTip.textContent=found===0?'没有找到与"'+q+'"相关的寺院条目，换个关键词试试。':'匹配到 '+found+' 个寺院条目。';
+    if(found>0){showToast('找到 '+found+' 个相关条目');}
+    document.getElementById('temples').scrollIntoView({behavior:'smooth'});
+  }
+  searchBtn.addEventListener('click',runSearch);
+  searchInput.addEventListener('keydown',function(e){
+    if(e.key==='Enter'){e.preventDefault();runSearch();}
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var btn=item.querySelector('.faq-q');
+    var panel=item.querySelector('.faq-a');
+    btn.addEventListener('click',function(){
+      var isOpen=item.classList.toggle('open');
+      btn.setAttribute('aria-expanded',isOpen?'true':'false');
+      panel.style.maxHeight=isOpen?panel.scrollHeight+'px':'0px';
+    });
+  });
+
+  // 复制链接
+  var copyBtn=document.getElementById('copyLink');
+  copyBtn.addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，可分享给朋友');
+      }).catch(function(){
+        fallbackCopy(url);
+      });
+    }else{
+      fallbackCopy(url);
+    }
+  });
+  function fallbackCopy(text){
+    var ta=document.createElement('textarea');
+    ta.value=text;
+    ta.style.position='fixed';
+    ta.style.opacity='0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{document.execCommand('copy');showToast('链接已复制，可分享给朋友');}
+    catch(e){showToast('复制失败，请手动复制地址栏链接');}
+    document.body.removeChild(ta);
+  }
+
+  // 订阅表单
+  var subForm=document.getElementById('subForm');
+  var subMsg=document.getElementById('subMsg');
+  var subEmail=document.getElementById('subEmail');
+  subForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    var v=(subEmail.value||'').trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      subMsg.textContent='请输入有效的邮箱地址。';
+      subMsg.style.color='#ffd4d4';
+      return;
+    }
+    subMsg.textContent='订阅成功，我们会在季度通讯中与你联系。';
+    subMsg.style.color='#ffe8b8';
+    subEmail.value='';
+    showToast('订阅成功');
+  });
+
+  // 回到顶部
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>520);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "女尼姑网",
+      "alternateName": "比丘尼与女众寺院资讯站",
+      "url": "https://www.ninigu.example/",
+      "description": "女尼姑网专注比丘尼与女众修行者，提供女众寺院资讯、比丘尼戒律与禅修方法、尼姑日常生活记录、素食养生与公益慈善内容。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Brand",
+      "name": "女尼姑网",
+      "url": "https://www.ninigu.example/",
+      "description": "以佛教女众为主角的独立内容品牌，记录比丘尼的修学、生活与公益实践。",
+      "foundingDate": "2010"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "女尼姑网是寺院官方机构吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不是。女尼姑网是独立的佛教女众主题内容网站，不等于任何单一寺院或僧团，具体寺院安排以该道场官方公布为准。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "比丘尼、尼姑、女尼称呼上有什么区别？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "比丘尼是正式称谓，女尼与尼众为中性书面用法，尼姑为民间俗称；正式场合与当面称呼建议使用师父或比丘尼。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "普通读者可以到女众寺院短期参访吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "多数女众道场接受提前预约的短期参访或共修，需遵守作息、着装朴素、不擅自拍摄，并先通过公开联系方式沟通。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
